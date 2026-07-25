@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node --watch src/index.js",
-    "start": "node src/index.js",
+    "dev": "node init && node --watch src/index.js",
+    "start": "node init && node src/index.js",
     "lint": "eslint src/**/*.js",
     "format": "prettier --write src/**/*.js",
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --testPathPatterns=tests/",
@@ -33,6 +33,7 @@
     "express": "^4.19.0",
     "express-rate-limit": "^8.3.2",
     "helmet": "^8.1.0",
+    "nodemailer": "^9.0.3",
     "winston": "^3.19.0",
     "zod": "^4.3.6"
   }
